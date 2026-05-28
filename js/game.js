@@ -23,7 +23,7 @@ player.height = 50;
 player.x = canvas.width/2;
 player.y = canvas.height - 25;
 
-player.color = "black";
+player.color = "yellow";
 
 
 // CREATE OBJECTS
